@@ -7,4 +7,4 @@
 
 ## コーディング規約CSS
 開発を行うにあたり、CSSの規約などをまとめる。
-* [ドキュメント](/coding-standards-css.md)
+* [ドキュメント](/emifuruichi8/docker_laravel/wiki/コーディング規約CSS)
